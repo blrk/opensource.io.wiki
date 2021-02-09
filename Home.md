@@ -1,4 +1,4 @@
-Welcome to the opensource.io wiki! :snake:
+:penguin: Welcome to the opensource.io wiki! :penguin:
 
 **Navigate to the links to get more info**
 
